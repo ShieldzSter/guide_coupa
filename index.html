@@ -1,0 +1,1299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A comprehensive HTML5 end-user guide for using Coupa for buying, approvals, receiving, invoices, expenses, suppliers, and troubleshooting.">
+  <meta name="theme-color" content="#006d70">
+  <title>Coupa End-User Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <div>
+        <span class="brand-title">Coupa End-User Guide</span>
+        <span class="brand-subtitle">HTML5 manual for GitHub Pages</span>
+      </div>
+    </div>
+    <div class="search-shell">
+      <label class="search" for="guideSearch">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.4-4.4m2.4-5.1a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <input id="guideSearch" type="search" placeholder="Search this guide" autocomplete="off" aria-controls="searchResults" aria-expanded="false">
+      </label>
+      <div id="searchResults" class="search-results" role="region" aria-label="Search results" aria-live="polite" hidden></div>
+    </div>
+    <div class="toolbar" aria-label="Guide tools">
+      <button id="navToggle" class="tool-button nav-toggle" type="button" aria-controls="guideNav" aria-expanded="true" aria-label="Hide navigation">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      </button>
+      <button id="expandAll" class="tool-button" type="button" aria-label="Expand all details">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button id="themeToggle" class="tool-button" type="button" aria-label="Toggle dark mode">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a6.8 6.8 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button id="printButton" class="tool-button" type="button" aria-label="Print guide">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="guideNav" class="sidebar" aria-label="Guide navigation">
+      <div class="nav-panel-header">
+        <span>Guide Navigation</span>
+        <small>Sort and browse by section</small>
+      </div>
+      <div class="nav-sort" role="group" aria-label="Sort navigation">
+        <button class="active" type="button" data-nav-sort="section">Section</button>
+        <button type="button" data-nav-sort="title">Title A-Z</button>
+      </div>
+      <nav id="guideNavList">
+        <div class="nav-group" data-nav-group="Start">
+          <h2>Start</h2>
+          <a href="#overview" data-title="Overview" data-section="Start" title="Overview">Overview</a>
+          <a href="#quick-start" data-title="Quick Start" data-section="Start" title="Quick Start">Quick Start</a>
+          <a href="#before-you-begin" data-title="Before You Begin" data-section="Start" title="Before You Begin">Before You Begin</a>
+          <a href="#navigation" data-title="Login and Navigation" data-section="Start" title="Login and Navigation">Login and Navigation</a>
+        </div>
+        <div class="nav-group" data-nav-group="Procure to Pay">
+          <h2>Procure to Pay</h2>
+          <a href="#buying" data-title="Buying" data-section="Procure to Pay" title="Buying">Buying</a>
+          <a href="#requisitions" data-title="Requisitions" data-section="Procure to Pay" title="Requisitions">Requisitions</a>
+          <a href="#approvals" data-title="Approvals" data-section="Procure to Pay" title="Approvals">Approvals</a>
+          <a href="#purchase-orders" data-title="Purchase Orders" data-section="Procure to Pay" title="Purchase Orders">Purchase Orders</a>
+          <a href="#receiving" data-title="Receiving" data-section="Procure to Pay" title="Receiving">Receiving</a>
+          <a href="#invoices" data-title="Invoices" data-section="Procure to Pay" title="Invoices">Invoices</a>
+        </div>
+        <div class="nav-group" data-nav-group="Manage">
+          <h2>Manage</h2>
+          <a href="#expenses" data-title="Expenses" data-section="Manage" title="Expenses">Expenses</a>
+          <a href="#suppliers" data-title="Supplier Requests and Updates" data-section="Manage" title="Supplier Requests and Updates">Supplier Requests and Updates</a>
+          <a href="#search-reporting" data-title="Search and Reporting" data-section="Manage" title="Search and Reporting">Search and Reporting</a>
+          <a href="#mobile" data-title="Mobile and Notifications for Managers" data-section="Manage" title="Mobile and Notifications for Managers">Mobile and Notifications for Managers</a>
+        </div>
+        <div class="nav-group" data-nav-group="Reference">
+          <h2>Reference</h2>
+          <a href="#troubleshooting" data-title="Troubleshooting" data-section="Reference" title="Troubleshooting">Troubleshooting</a>
+          <a href="#glossary" data-title="Glossary" data-section="Reference" title="Glossary">Glossary</a>
+          <a href="#governance" data-title="Governance" data-section="Reference" title="Governance">Governance</a>
+        </div>
+      </nav>
+    </aside>
+
+    <main id="main" class="content">
+      <section id="overview" class="hero guide-section">
+        <div class="hero-copy">
+          <p class="section-label">Public training manual</p>
+          <h1>Coupa End-User Guide</h1>
+          <p class="lead">A practical manual for employees who request purchases, approve transactions, receive goods or services, review invoices, submit expenses, and look up spend activity in Coupa.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#quick-start">Start with the workflow</a>
+          </div>
+          <div class="notice">
+            <strong>Important:</strong> Coupa is highly configurable. Your menus, field names, approval routing, supplier process, and payment rules may differ from this guide. Use this as a baseline, then align it with your internal procurement, AP, expense, tax, and security policies.
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/procure-to-pay-workflow.png" alt="Illustration of a request, approval, purchase order, receiving, and invoice workflow">
+          <figcaption>Procure-to-pay in Coupa is a linked chain of request, approval, order, receipt, invoice, and payment activity.</figcaption>
+        </figure>
+      </section>
+
+      <section id="quick-start" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Start here</p>
+          <h2>Quick Start: The End-User Flow</h2>
+          <p>Most Coupa work starts with a business need and ends when the supplier is paid or the employee is reimbursed. The cleanest requests include the right supplier, category, accounting, justification, and attachments before approval starts.</p>
+        </div>
+
+        <div class="workflow-explorer" aria-labelledby="workflowExplorerTitle">
+          <div>
+            <h3 id="workflowExplorerTitle">Clickable Process Workflow</h3>
+            <p>Click each hotspot to see what the learner should know before moving to the next step.</p>
+          </div>
+          <div class="workflow-map" aria-label="Interactive procure-to-pay workflow">
+            <button type="button" class="hotspot active" data-hotspot="plan"><span>1</span>Plan</button>
+            <button type="button" class="hotspot" data-hotspot="request"><span>2</span>Request</button>
+            <button type="button" class="hotspot" data-hotspot="approve"><span>3</span>Approve</button>
+            <button type="button" class="hotspot" data-hotspot="order"><span>4</span>Order</button>
+            <button type="button" class="hotspot" data-hotspot="receive"><span>5</span>Receive</button>
+            <button type="button" class="hotspot" data-hotspot="invoice"><span>6</span>Invoice</button>
+            <button type="button" class="hotspot" data-hotspot="track"><span>7</span>Track</button>
+          </div>
+          <article class="workflow-detail" aria-live="polite">
+            <span id="workflowStepNumber">Step 1</span>
+            <h4 id="workflowStepTitle">Plan the purchase</h4>
+            <p id="workflowStepText">Confirm policy, supplier, quote, budget, category, security, tax, and timing before creating the request. Strong planning prevents slow approvals and invoice exceptions later.</p>
+          </article>
+        </div>
+
+        <div class="quick-grid">
+          <article>
+            <h3>If you are a requester</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Search for an existing supplier and catalog item first.</label></li>
+              <li><label><input type="checkbox"> Add a clear business justification and need-by date.</label></li>
+              <li><label><input type="checkbox"> Attach quote, contract, SOW, renewal notice, or approval evidence.</label></li>
+              <li><label><input type="checkbox"> Verify ship-to, bill-to, accounting, tax, commodity, and currency.</label></li>
+              <li><label><input type="checkbox"> Submit the cart and monitor approval comments.</label></li>
+            </ul>
+          </article>
+          <article>
+            <h3>If you are an approver</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Review the request purpose, supplier, amount, and attachments.</label></li>
+              <li><label><input type="checkbox"> Check budget ownership, policy fit, and risk flags.</label></li>
+              <li><label><input type="checkbox"> Approve only when the purchase is complete and compliant.</label></li>
+              <li><label><input type="checkbox"> Reject or comment when the requester must revise details.</label></li>
+              <li><label><input type="checkbox"> Use delegation before time off so approvals do not stall.</label></li>
+            </ul>
+          </article>
+          <article>
+            <h3>If you are a receiver</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Confirm the PO line, supplier, item, quantity, and delivery date.</label></li>
+              <li><label><input type="checkbox"> Receive only what was actually delivered or performed.</label></li>
+              <li><label><input type="checkbox"> Use partial receipts for partial deliveries or milestones.</label></li>
+              <li><label><input type="checkbox"> Add packing slip, delivery proof, or service confirmation when needed.</label></li>
+              <li><label><input type="checkbox"> Correct mistakes quickly before the invoice is finalized.</label></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="before-you-begin" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Orientation</p>
+          <h2>Before You Begin</h2>
+          <p>Coupa is a business spend management platform. End users usually interact with it through purchasing, approvals, receiving, invoices, supplier requests, and expense workflows.</p>
+        </div>
+
+        <div class="callout-grid">
+          <article class="callout">
+            <h3>What Coupa does</h3>
+            <p>Coupa centralizes spend requests and routes them through company policy before money is committed. It links documents together so a requester, approver, buyer, receiver, AP user, and supplier can work from one record trail.</p>
+          </article>
+          <article class="callout">
+            <h3>What Coupa does not decide</h3>
+            <p>Coupa enforces the configuration your company builds. It does not replace your procurement policy, approval authority, supplier due diligence, tax rules, budget process, data security review, or contract requirements.</p>
+          </article>
+          <article class="callout">
+            <h3>Why clean entry matters</h3>
+            <p>Wrong supplier, category, account, quantity, price, or receiving details can delay approvals, PO delivery, invoice matching, and payment. Fixing data early is faster than clearing exceptions later.</p>
+          </article>
+        </div>
+
+        <h3>Common end-user roles</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Role</th>
+                <th>What the user usually does</th>
+                <th>What to watch</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Requester</td>
+                <td>Creates carts or requisitions, attaches support, tracks approvals, confirms delivery.</td>
+                <td>Supplier, price, commodity, accounting, contract, quote, and receipt accuracy.</td>
+              </tr>
+              <tr>
+                <td>Approver</td>
+                <td>Reviews requisitions, invoices, expenses, and change requests routed by policy.</td>
+                <td>Budget authority, business need, policy fit, risk, and complete documentation.</td>
+              </tr>
+              <tr>
+                <td>Receiver</td>
+                <td>Confirms goods received or services performed against a PO line.</td>
+                <td>Receiving the right line, quantity, amount, date, and evidence.</td>
+              </tr>
+              <tr>
+                <td>Buyer or procurement contact</td>
+                <td>Supports sourcing, contracts, supplier onboarding, PO questions, and change requests.</td>
+                <td>Requests stuck in buyer action, sourcing needs, supplier setup, and policy exceptions.</td>
+              </tr>
+              <tr>
+                <td>AP or invoice owner</td>
+                <td>Processes invoices, resolves match exceptions, handles payment and supplier invoice questions.</td>
+                <td>PO receipt status, invoice mismatches, remit-to data, tax, and payment terms.</td>
+              </tr>
+              <tr>
+                <td>Expense user</td>
+                <td>Creates expense reports, attaches receipts, submits for approval and reimbursement.</td>
+                <td>Policy compliance, receipt quality, categories, attendees, currency, and coding.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="navigation" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Account basics</p>
+          <h2>Login and Navigation</h2>
+          <p>Your company may use single sign-on, multifactor authentication, direct Coupa login, or both. The exact URL and login method are company-specific.</p>
+        </div>
+
+        <div class="two-column">
+          <div>
+            <h3>First login checklist</h3>
+            <ol class="steps">
+              <li>Open your company Coupa URL or the internal procurement portal link.</li>
+              <li>Sign in with company SSO or the login method your administrator provides.</li>
+              <li>Review your profile: name, email, default ship-to, default account, manager, department, and notification preferences.</li>
+              <li>Set or verify multifactor authentication if your company requires it.</li>
+              <li>Confirm your home page shows the right tiles, menu options, and To Do list for your role.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Navigation areas to learn</h3>
+            <ul class="plain-list">
+              <li><strong>Search:</strong> Find catalog items, forms, documents, suppliers, and activity.</li>
+              <li><strong>Home or To Do:</strong> Open work waiting for your action.</li>
+              <li><strong>Shop or Buy:</strong> Create carts and requisitions.</li>
+              <li><strong>Activity:</strong> Track requisitions, orders, approvals, receipts, invoices, and expenses.</li>
+              <li><strong>Account or Profile:</strong> Manage preferences, delegates, defaults, and history.</li>
+            </ul>
+          </div>
+        </div>
+
+        <details>
+          <summary>Set up delegates and out-of-office coverage</summary>
+          <p>Use delegates when someone else must approve or act on your behalf during planned absence. Choose a person who has the right business context and system access. Add dates, scope, and any required comments according to your company policy. Remove or expire delegation when you return.</p>
+        </details>
+        <details>
+          <summary>Notification hygiene</summary>
+          <p>Keep notifications actionable. Enable email or mobile alerts for approvals, returned requests, invoice exceptions, receiving tasks, and comments. Avoid turning off notices that your role depends on, especially if your approvals or receipts affect supplier payment.</p>
+        </details>
+      </section>
+
+      <section id="buying" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Purchasing</p>
+          <h2>Buying in Coupa</h2>
+          <p>Buying in Coupa is normally done by creating a cart that becomes a requisition after checkout. The path you choose depends on whether the item is cataloged, supplier-hosted, service-based, or unusual.</p>
+        </div>
+
+        <figure class="section-art">
+          <img src="assets/buying-requisitions-art.png" alt="Illustration of an employee creating a purchase request with catalog, cart, approval, and accounting panels">
+          <figcaption>Use this section for the shopping, cart, checkout, and requisition-review screenshots from your own Coupa environment.</figcaption>
+        </figure>
+
+        <div class="screenshot-slots" aria-label="Recommended Coupa screenshots for buying">
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Shop or catalog home</strong>
+            <p>Show users where to search items, open punchouts, and start forms.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Cart checkout</strong>
+            <p>Capture ship-to, requested-for, need-by date, accounting, and attachments.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Requisition summary</strong>
+            <p>Show status, approval chain, comments, and related documents.</p>
+          </article>
+        </div>
+
+        <div class="decision">
+          <h3>Choose the right buying path</h3>
+          <div class="decision-grid">
+            <article>
+              <h4>Catalog item</h4>
+              <p>Use when the item is already available in Coupa with approved supplier, price, unit of measure, and category data.</p>
+              <p class="best-for">Best for standard office, IT, lab, MRO, or repeat purchases.</p>
+            </article>
+            <article>
+              <h4>Punchout</h4>
+              <p>Use when Coupa sends you to a supplier site, you build a cart there, and the cart returns to Coupa for approval.</p>
+              <p class="best-for">Best for suppliers with large or frequently changing catalogs.</p>
+            </article>
+            <article>
+              <h4>Non-catalog or free-form</h4>
+              <p>Use when no catalog item exists and the purchase must be described manually with price, supplier, commodity, and justification.</p>
+              <p class="best-for">Best for one-time goods, services, subscriptions, and custom items.</p>
+            </article>
+            <article>
+              <h4>Request form</h4>
+              <p>Use when your company needs structured intake for software, contractors, events, legal review, security review, capital purchases, or supplier onboarding.</p>
+              <p class="best-for">Best for controlled categories and policy-heavy spend.</p>
+            </article>
+          </div>
+        </div>
+
+        <h3>Before creating a request</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Gather this</th>
+                <th>Why it matters</th>
+                <th>Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Business justification</td>
+                <td>Approvers need to understand why the spend is necessary.</td>
+                <td>Project need, customer commitment, renewal, replacement, compliance requirement.</td>
+              </tr>
+              <tr>
+                <td>Supplier details</td>
+                <td>Coupa must route the PO and invoice to the right legal supplier.</td>
+                <td>Supplier name, contact, quote, contract, remit-to, tax information if requested.</td>
+              </tr>
+              <tr>
+                <td>Price and quantity</td>
+                <td>Approval and invoice matching depend on the requested amount.</td>
+                <td>Quote line, quantity, unit price, shipping, tax, recurring cost, one-time fees.</td>
+              </tr>
+              <tr>
+                <td>Accounting</td>
+                <td>Spend must hit the right cost center, GL account, project, region, or entity.</td>
+                <td>Department, account code, project, location, business unit, split coding.</td>
+              </tr>
+              <tr>
+                <td>Attachments</td>
+                <td>Support documents reduce back-and-forth and help audit trails.</td>
+                <td>Quote, SOW, contract, renewal notice, security approval, tax exemption, sole source note.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details open>
+          <summary>Create a catalog request</summary>
+          <ol class="steps">
+            <li>Search for the item by keyword, supplier, part number, commodity, or category.</li>
+            <li>Review item description, price, unit of measure, contract indicator, supplier, and delivery expectations.</li>
+            <li>Add the item to cart and adjust quantity only when allowed.</li>
+            <li>Open checkout and verify requester, requested-for user, ship-to address, account coding, need-by date, and attachments.</li>
+            <li>Submit the cart. Coupa routes it according to approval policy.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Create a punchout request</summary>
+          <ol class="steps">
+            <li>Select the supplier punchout tile from Coupa.</li>
+            <li>Shop on the supplier site. Do not complete payment on the supplier site unless your company explicitly allows it.</li>
+            <li>Return the cart to Coupa using the supplier site's checkout or transfer button.</li>
+            <li>Review all lines in Coupa. Supplier carts can bring back wrong descriptions, units, shipping, or pricing if the cart changed.</li>
+            <li>Submit through Coupa for approval and PO creation.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Create a non-catalog request</summary>
+          <ol class="steps">
+            <li>Choose the non-catalog, free-form, or request form option your company provides.</li>
+            <li>Enter a precise description. Avoid generic labels like "services" or "materials".</li>
+            <li>Select or request the supplier. Do not create duplicate suppliers.</li>
+            <li>Enter quantity, unit price, currency, commodity, accounting, and delivery details.</li>
+            <li>Attach quote, contract, and other required evidence.</li>
+            <li>Submit and monitor for buyer, procurement, security, finance, or legal comments.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="requisitions" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Document control</p>
+          <h2>Requisitions</h2>
+          <p>A requisition is the internal request to spend money. It is not usually a supplier-facing document. After full approval, Coupa can create a purchase order or another downstream document based on your configuration.</p>
+        </div>
+
+        <div class="two-column">
+          <div>
+            <h3>Header fields</h3>
+            <ul class="plain-list">
+              <li><strong>Requester or requested for:</strong> Person who owns the need.</li>
+              <li><strong>Ship-to and attention:</strong> Where goods are delivered or who receives service confirmation.</li>
+              <li><strong>Supplier:</strong> Legal supplier that will receive the PO.</li>
+              <li><strong>Justification:</strong> Business reason and context for approval.</li>
+              <li><strong>Attachments:</strong> Supporting documents and audit evidence.</li>
+              <li><strong>Approvers and watchers:</strong> People who approve or follow the request.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Line fields</h3>
+            <ul class="plain-list">
+              <li><strong>Description:</strong> What is being purchased.</li>
+              <li><strong>Quantity or amount:</strong> Goods use quantity; services may use amount or milestones.</li>
+              <li><strong>Unit price and currency:</strong> Basis for approvals and matching.</li>
+              <li><strong>Commodity:</strong> Drives routing, spend classification, and policy.</li>
+              <li><strong>Accounting:</strong> Cost center, GL, project, entity, region, or split.</li>
+              <li><strong>Need-by date:</strong> When delivery or service should happen.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Status meanings</h3>
+        <div class="status-visual">
+          <div class="mock-status-strip" aria-hidden="true">
+            <span class="status-pill status-draft">Draft</span>
+            <span class="status-pill status-pending">Pending approval</span>
+            <span class="status-pill status-buyer">Buyer action</span>
+            <span class="status-pill status-approved">Approved</span>
+            <span class="status-pill status-ordered">Ordered</span>
+            <span class="status-pill status-received">Received</span>
+            <span class="status-pill status-invoiced">Invoiced</span>
+            <span class="status-pill status-closed">Closed</span>
+          </div>
+          <p>These stock status badges use consistent colors to help learners read the process quickly. Your Coupa environment may use different wording or colors, but the learning model still works: gray is draft/closed, amber is waiting, teal/green is healthy progress, blue is ordered/invoiced, and coral means action or correction is needed.</p>
+        </div>
+        <div class="status-grid">
+          <article data-status="draft"><strong>Draft</strong><span>Saved but not submitted. Color: gray.</span></article>
+          <article data-status="pending"><strong>Pending approval</strong><span>Waiting for one or more approvers. Color: amber.</span></article>
+          <article data-status="buyer"><strong>Pending buyer action</strong><span>Procurement or a buyer must review, source, or adjust. Color: violet-blue.</span></article>
+          <article data-status="approved"><strong>Approved</strong><span>Approval complete; PO creation may be next. Color: teal.</span></article>
+          <article data-status="ordered"><strong>Ordered</strong><span>Converted to or linked with a purchase order. Color: blue.</span></article>
+          <article data-status="partial"><strong>Partially received</strong><span>Some goods or services were received, but not all. Color: light green.</span></article>
+          <article data-status="received"><strong>Received</strong><span>Delivery or service completion has been confirmed. Color: green.</span></article>
+          <article data-status="invoiced"><strong>Invoiced</strong><span>An invoice exists and may be matching, on hold, or approved. Color: indigo.</span></article>
+          <article data-status="withdrawn"><strong>Withdrawn</strong><span>Removed from approval before completion, if allowed. Color: muted red.</span></article>
+          <article data-status="rejected"><strong>Rejected</strong><span>Returned by approver; revise or restart if appropriate. Color: coral.</span></article>
+          <article data-status="closed"><strong>Closed</strong><span>No further routine action expected. Color: charcoal.</span></article>
+        </div>
+
+        <details open>
+          <summary>Review and revise a requisition</summary>
+          <ol class="steps">
+            <li>Open Activity or Recent Activity and choose the requisition.</li>
+            <li>Read comments and approval history before editing.</li>
+            <li>If it is still draft, update fields and resubmit.</li>
+            <li>If it is pending approval, withdraw or request procurement help if your configuration prevents edits.</li>
+            <li>If it is already ordered, use a PO change request or cancellation process instead of editing the requisition.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Add an approver or watcher</summary>
+          <p>If your configuration allows it, open the approver section and add a person after the current approver, at the end of the chain, or as a watcher. A watcher receives visibility but usually cannot approve. Add approvers only when they have real authority or required context.</p>
+        </details>
+        <details>
+          <summary>Use comments well</summary>
+          <p>Use comments for durable context: what changed, why an exception is acceptable, who confirmed budget, why a supplier was selected, or what is still missing. Avoid using comments as a substitute for required fields or attachments.</p>
+        </details>
+      </section>
+
+      <section id="approvals" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Controls</p>
+          <h2>Approvals</h2>
+          <p>Approvals help confirm that spend is necessary, budgeted, compliant, and correctly coded before the company commits money or pays a supplier.</p>
+        </div>
+
+        <figure class="section-art">
+          <img src="assets/approvals-art.png" alt="Illustration of an approver reviewing routed requests with approve, comment, and exception states">
+          <figcaption>Pair this section with approved screenshots of the To Do list, approval detail page, and comments panel.</figcaption>
+        </figure>
+
+        <div class="screenshot-slots" aria-label="Recommended Coupa screenshots for approvals">
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Approval inbox</strong>
+            <p>Show where pending approvals appear and how users open them.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Approval record</strong>
+            <p>Capture header, lines, attachments, and the approval chain.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Reject or comment</strong>
+            <p>Show the comment field and the expected detail for returned work.</p>
+          </article>
+        </div>
+
+        <div class="approval-panel">
+          <div>
+            <h3>What to review before approving</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Business need and timing are clear.</label></li>
+              <li><label><input type="checkbox"> Supplier is appropriate and not duplicated.</label></li>
+              <li><label><input type="checkbox"> Amount, quantity, currency, tax, and shipping look right.</label></li>
+              <li><label><input type="checkbox"> Attachments support the request.</label></li>
+              <li><label><input type="checkbox"> Accounting and budget owner are correct.</label></li>
+              <li><label><input type="checkbox"> Policy-sensitive categories have required review.</label></li>
+            </ul>
+          </div>
+          <div class="approval-actions" aria-label="Approval action guidance">
+            <article>
+              <h4>Approve</h4>
+              <p>Use when the request is complete and within your authority.</p>
+            </article>
+            <article>
+              <h4>Reject</h4>
+              <p>Use when the requester must correct the transaction or the spend should not proceed.</p>
+            </article>
+            <article>
+              <h4>Comment</h4>
+              <p>Use when you need clarification or want to document the approval rationale.</p>
+            </article>
+            <article>
+              <h4>Delegate</h4>
+              <p>Use before absence so work does not wait for your return.</p>
+            </article>
+          </div>
+        </div>
+
+        <details open>
+          <summary>Approve from the To Do list</summary>
+          <ol class="steps">
+            <li>Open your Coupa home page or To Do list.</li>
+            <li>Select the requisition, invoice, PO change request, or expense report.</li>
+            <li>Review header, lines, attachments, comments, approval chain, supplier, and coding.</li>
+            <li>Add comments if needed.</li>
+            <li>Approve or reject. If you reject, explain exactly what the requester should fix.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Approve from email or mobile</summary>
+          <p>Your company may allow approval from email or the mobile app. Use quick approval only when the notification contains enough detail and you trust the context. Open the full Coupa record when the request is high value, unusual, missing attachments, policy sensitive, or related to an invoice exception.</p>
+        </details>
+      </section>
+
+      <section id="purchase-orders" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Supplier commitment</p>
+          <h2>Purchase Orders</h2>
+          <p>A purchase order is the supplier-facing commitment created after the internal request is approved. It tells the supplier what to provide, where to deliver, and how the invoice should match.</p>
+        </div>
+
+        <div class="callout-grid">
+          <article class="callout">
+            <h3>Do not bypass the PO</h3>
+            <p>Unless your policy explicitly allows another path, avoid asking a supplier to start work before the PO is issued. Bypassing the PO can create contract, budget, receipt, and invoice problems.</p>
+          </article>
+          <article class="callout">
+            <h3>Check PO delivery</h3>
+            <p>If the supplier says they did not receive the PO, verify the PO number, supplier contact, delivery method, and PO status. Then contact procurement or AP with the link.</p>
+          </article>
+          <article class="callout">
+            <h3>Change only through process</h3>
+            <p>If price, quantity, supplier, delivery, accounting, or scope changes after approval, use the change request or cancellation process. Do not rely on email promises alone.</p>
+          </article>
+        </div>
+
+        <h3>Common PO questions</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Question</th>
+                <th>What to check</th>
+                <th>Likely owner</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Where is my PO?</td>
+                <td>Requisition status, approval history, buyer action, and PO number.</td>
+                <td>Requester, procurement, buyer.</td>
+              </tr>
+              <tr>
+                <td>Can I change the order?</td>
+                <td>Whether the PO was issued, received, invoiced, or closed.</td>
+                <td>Requester, buyer, procurement.</td>
+              </tr>
+              <tr>
+                <td>Can I cancel the PO?</td>
+                <td>Supplier fulfillment, receipt status, invoice status, and cancellation policy.</td>
+                <td>Requester, buyer, AP.</td>
+              </tr>
+              <tr>
+                <td>Why is the invoice blocked?</td>
+                <td>Price, quantity, receipt, tax, shipping, payment terms, or supplier data mismatch.</td>
+                <td>Requester, receiver, AP, supplier.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="receiving" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Receipt confirmation</p>
+          <h2>Receiving Goods and Services</h2>
+          <p>Receiving tells Coupa that the company actually received goods or services. It is often required before AP can pay invoices under 3-way match rules.</p>
+        </div>
+
+        <figure class="section-art">
+          <img src="assets/receiving-invoices-art.png" alt="Illustration of a receiver scanning delivered goods and matching receipt, purchase order, and invoice documents">
+          <figcaption>Use sanitized screenshots of the receive action, PO line receipt fields, and receipt history when you have permission to publish them.</figcaption>
+        </figure>
+
+        <div class="screenshot-slots" aria-label="Recommended Coupa screenshots for receiving and invoices">
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Receive action</strong>
+            <p>Show the button or menu users select from the PO or receiving task.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Receipt entry</strong>
+            <p>Capture quantity, amount, date, packing slip, comments, and attachment fields.</p>
+          </article>
+          <article>
+            <div class="mock-screen" aria-hidden="true"><div></div><b></b><i></i><i></i><i></i></div>
+            <span>Sample app view</span>
+            <strong>Invoice match</strong>
+            <p>Show PO, receipt, invoice, and exception areas without sensitive data.</p>
+          </article>
+        </div>
+
+        <div class="two-column">
+          <div>
+            <h3>When to receive</h3>
+            <p>Receive when goods are physically delivered, services are completed, or a contractual milestone is accepted. Do not receive early just to clear an invoice unless policy permits it and the business owner confirms performance.</p>
+          </div>
+          <div>
+            <h3>What to receive</h3>
+            <p>Receive the exact PO line, quantity, amount, or milestone that was delivered. If delivery is partial, receive only the partial amount. If the supplier substituted an item or over-delivered, contact procurement or AP before receiving.</p>
+          </div>
+        </div>
+
+        <details open>
+          <summary>Receive quantity-based goods</summary>
+          <ol class="steps">
+            <li>Open the requisition or purchase order from Activity or your receiving task.</li>
+            <li>Select the receive action for the correct PO line.</li>
+            <li>Enter the quantity received, receipt date, packing slip, and comments if required.</li>
+            <li>Attach delivery evidence when required.</li>
+            <li>Submit the receipt and confirm the line status updates.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Receive services or amount-based lines</summary>
+          <ol class="steps">
+            <li>Confirm the service period, milestone, deliverable, or amount completed.</li>
+            <li>Open the correct PO line and choose the service or amount receipt action.</li>
+            <li>Enter the amount, percentage, or milestone accepted.</li>
+            <li>Attach timesheet, acceptance email, SOW milestone evidence, or completion document as policy requires.</li>
+            <li>Submit and monitor invoice matching.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Correct a receipt</summary>
+          <p>If you received the wrong quantity or line, use the correction, void, return, or negative receipt process your company enables. Correct mistakes quickly and include a comment that explains what happened. If the invoice has already matched or paid, contact AP.</p>
+        </details>
+      </section>
+
+      <section id="invoices" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Accounts payable</p>
+          <h2>Invoices</h2>
+          <p>Invoices usually come from suppliers through the Coupa Supplier Portal, supplier actionable notification email, cXML, or email/PDF intake depending on your company's configuration. End users mainly approve exceptions, confirm receipt, or answer AP questions.</p>
+        </div>
+
+        <div class="match-card">
+          <h3>Invoice matching at a glance</h3>
+          <div class="match-grid">
+            <article>
+              <strong>2-way match</strong>
+              <p>Invoice is compared with the purchase order. Used where receiving is not required or for certain services.</p>
+            </article>
+            <article>
+              <strong>3-way match</strong>
+              <p>Invoice is compared with purchase order and receipt. Used where receipt confirmation is required before payment.</p>
+            </article>
+            <article>
+              <strong>Exception</strong>
+              <p>Something does not match, such as price, quantity, tax, shipping, supplier, receipt, or coding.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="match-infographic" aria-label="Invoice matching infographic">
+          <article>
+            <h3>2-way match</h3>
+            <div class="match-path">
+              <span>PO</span>
+              <b></b>
+              <span>Invoice</span>
+            </div>
+            <p>AP compares the supplier invoice against the purchase order. This is common for services, subscriptions, or categories where receiving is not required.</p>
+            <ul>
+              <li>Supplier and PO are correct.</li>
+              <li>Price, currency, tax, and quantity/amount are within tolerance.</li>
+              <li>No receipt is needed before approval or payment.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>3-way match</h3>
+            <div class="match-path three-way">
+              <span>PO</span>
+              <b></b>
+              <span>Receipt</span>
+              <b></b>
+              <span>Invoice</span>
+            </div>
+            <p>AP compares the purchase order, confirmed receipt, and invoice. This is common for goods or services where delivery must be acknowledged before payment.</p>
+            <ul>
+              <li>The PO defines what was ordered.</li>
+              <li>The receipt confirms what was delivered or accepted.</li>
+              <li>The invoice must fit both records or it becomes an exception.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3>What end users do with invoices</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Task</th>
+                <th>When it happens</th>
+                <th>Good response</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Approve an invoice</td>
+                <td>Policy routes an invoice to you because you requested, own, or manage the spend.</td>
+                <td>Compare invoice to PO, receipt, contract, and actual delivery. Approve only if accurate.</td>
+              </tr>
+              <tr>
+                <td>Resolve a receipt hold</td>
+                <td>Invoice cannot match because receiving is missing or incomplete.</td>
+                <td>Receive delivered goods or services, or explain why the invoice should not be paid yet.</td>
+              </tr>
+              <tr>
+                <td>Resolve a price or quantity variance</td>
+                <td>Invoice amount differs from PO or receipt beyond tolerance.</td>
+                <td>Confirm whether the supplier invoice is correct, the PO needs change, or the invoice should be disputed.</td>
+              </tr>
+              <tr>
+                <td>Dispute or reject</td>
+                <td>Supplier billed the wrong item, amount, tax, delivery, PO, or legal entity.</td>
+                <td>Add a precise comment and route to AP, procurement, or supplier correction process.</td>
+              </tr>
+              <tr>
+                <td>Answer supplier payment questions</td>
+                <td>Supplier asks about payment status or invoice handling.</td>
+                <td>Direct suppliers to the approved supplier channel or AP contact. Do not promise payment outside AP terms.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details open>
+          <summary>Review an invoice approval</summary>
+          <ol class="steps">
+            <li>Open the invoice from To Do, email, mobile, or Activity.</li>
+            <li>Check supplier, PO, invoice number, invoice date, currency, amount, tax, shipping, and payment terms.</li>
+            <li>Compare invoice lines to PO lines and receipts.</li>
+            <li>Open attachments and confirm the legal invoice is readable.</li>
+            <li>Approve, reject, dispute, or comment according to what the invoice needs.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="expenses" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Employee spend</p>
+          <h2>Expenses</h2>
+          <p>If your company uses Coupa Expenses, employees can create expense reports for reimbursement or corporate card reconciliation. Expense features vary widely by company policy.</p>
+        </div>
+
+        <figure class="section-art">
+          <img src="assets/expenses-suppliers-art.png" alt="Illustration of receipt capture, expense report review, supplier profile cards, onboarding, and support routing">
+          <figcaption>This artwork also supports the supplier and support sections; add internal screenshots for exact expense categories, receipt capture, and supplier request forms.</figcaption>
+        </figure>
+
+        <div class="screenshot-slots" aria-label="Recommended Coupa screenshots for expenses and suppliers">
+          <article>
+            <div class="mock-screen app-shot expense-shot" aria-hidden="true">
+              <div class="shot-window-bar"><span></span><span></span><span></span></div>
+              <div class="expense-summary">
+                <span class="shot-title">Travel Report</span>
+                <span class="shot-badge warning">Policy review</span>
+              </div>
+              <div class="expense-line">
+                <span>Hotel</span>
+                <span>$642.10</span>
+              </div>
+              <div class="expense-line">
+                <span>Meals</span>
+                <span>$86.42</span>
+              </div>
+              <div class="receipt-strip">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <span>Sample app view</span>
+            <strong>Expense report</strong>
+            <p>Show report header, line categories, receipt attachments, and policy warnings.</p>
+          </article>
+          <article>
+            <div class="mock-screen app-shot supplier-shot" aria-hidden="true">
+              <div class="shot-window-bar"><span></span><span></span><span></span></div>
+              <div class="supplier-profile">
+                <span class="supplier-avatar">S</span>
+                <span class="shot-title">New Supplier</span>
+                <span class="shot-badge">Draft</span>
+              </div>
+              <div class="supplier-fields">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="approval-dots">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <span>Sample app view</span>
+            <strong>Supplier request</strong>
+            <p>Capture the fields needed to request or update a supplier.</p>
+          </article>
+          <article>
+            <div class="mock-screen app-shot support-shot" aria-hidden="true">
+              <div class="shot-window-bar"><span></span><span></span><span></span></div>
+              <div class="support-route active">
+                <span>Procurement</span>
+                <span>Buying help</span>
+              </div>
+              <div class="support-route">
+                <span>AP</span>
+                <span>Invoice issue</span>
+              </div>
+              <div class="support-route">
+                <span>Expense</span>
+                <span>Report return</span>
+              </div>
+            </div>
+            <span>Sample app view</span>
+            <strong>Support routing</strong>
+            <p>Show where users go for procurement, AP, expense, or IT help.</p>
+          </article>
+        </div>
+
+        <div class="expense-grid">
+          <article>
+            <h3>Prepare</h3>
+            <p>Collect receipts, trip purpose, attendee list, merchant, date, amount, currency, exchange rate, project, client, and policy justification.</p>
+          </article>
+          <article>
+            <h3>Create</h3>
+            <p>Start a report, choose expense categories, enter line details, attach receipts, and code each line correctly.</p>
+          </article>
+          <article>
+            <h3>Submit</h3>
+            <p>Review warnings, fix policy errors, add comments for exceptions, and submit to the approval chain.</p>
+          </article>
+          <article>
+            <h3>Track</h3>
+            <p>Monitor approval, reimbursement, card matching, and returned reports in Activity or expense history.</p>
+          </article>
+        </div>
+
+        <details open>
+          <summary>Create an expense report</summary>
+          <ol class="steps">
+            <li>Open Expenses and create a new report.</li>
+            <li>Add a descriptive report name, business purpose, date range, and trip or project context.</li>
+            <li>Add each expense line with category, merchant, date, amount, currency, attendees, and accounting.</li>
+            <li>Attach receipts or use mobile receipt capture if enabled.</li>
+            <li>Fix policy warnings. If an exception is legitimate, explain it in comments.</li>
+            <li>Submit and respond quickly to approver or audit questions.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Common expense issues</summary>
+          <ul class="plain-list">
+            <li><strong>Missing receipt:</strong> Attach replacement evidence or complete the missing receipt affidavit if policy allows it.</li>
+            <li><strong>Wrong category:</strong> Choose the category that matches the actual spend, not the easiest approval path.</li>
+            <li><strong>Personal charge:</strong> Mark as personal or follow payroll/card repayment process.</li>
+            <li><strong>Split expense:</strong> Split by project, attendee, department, or business purpose if required.</li>
+            <li><strong>Returned report:</strong> Read the approver comment, revise the line, and resubmit.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="suppliers" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Supplier data</p>
+          <h2>Supplier Requests and Updates</h2>
+          <p>Supplier setup is usually controlled because supplier master data affects contracting, risk review, tax reporting, invoicing, and payment. Always search before requesting a new supplier.</p>
+        </div>
+
+        <div class="visual-note">
+          <strong>Screenshot guidance:</strong> Use only sanitized, approved supplier-form screenshots. Hide tax IDs, bank data, personal contact details, contract terms, and any internal risk scoring before publishing.
+        </div>
+
+        <div class="supplier-process" aria-label="New supplier approval process">
+          <article>
+            <span>1</span>
+            <h3>Search first</h3>
+            <p>Confirm the supplier is not already active under a legal name, DBA, parent company, or alternate spelling.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Submit request</h3>
+            <p>Provide business reason, category, expected spend, contact details, quote or contract, and any risk information.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Review and vetting</h3>
+            <p>Procurement, AP, tax, legal, security, privacy, or risk teams review the supplier before use.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Supplier completes setup</h3>
+            <p>The supplier may need to provide tax, address, contact, payment, insurance, banking, and portal information.</p>
+          </article>
+          <article>
+            <span>5</span>
+            <h3>Approval to use</h3>
+            <p>Only create the purchase request after the supplier is approved and active. Do not promise work or payment before approval.</p>
+          </article>
+        </div>
+
+        <div class="two-column">
+          <div>
+            <h3>Request a new supplier</h3>
+            <ol class="steps">
+              <li>Search for the supplier by legal name, DBA, domain, tax ID fragment, or known contact.</li>
+              <li>If no match exists, open the new supplier request form.</li>
+              <li>Enter legal name, address, website, contact name, email, category, country, and purpose.</li>
+              <li>Attach quote, SOW, contract draft, due diligence, or other required evidence.</li>
+              <li>Submit and monitor onboarding status before creating or completing the purchase request.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Request supplier updates</h3>
+            <ol class="steps">
+              <li>Open the supplier record or supplier update form.</li>
+              <li>Describe the needed change: contact, address, bank, tax, remit-to, payment terms, or catalog.</li>
+              <li>Attach evidence. Sensitive payment changes often require stronger validation.</li>
+              <li>Do not send bank updates through informal email channels if policy forbids it.</li>
+              <li>Wait for approval before relying on the updated data.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="notice warning">
+          <strong>Security note:</strong> Supplier bank or remit-to updates are high-risk. Follow your company's fraud prevention procedure, callback validation, and AP controls before any payment data change.
+        </div>
+      </section>
+
+      <section id="search-reporting" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Visibility</p>
+          <h2>Search, Activity, and Reporting</h2>
+          <p>Most day-to-day questions can be answered from the document record: status, approval chain, comments, attachments, history, related PO, receipt, invoice, and payment information.</p>
+        </div>
+
+        <div class="report-capabilities">
+          <article>
+            <h3>Operational tracking</h3>
+            <p>Find aging requests, blocked approvals, POs pending receipt, invoices on hold, and supplier setup tasks before they become escalations.</p>
+          </article>
+          <article>
+            <h3>Audit evidence</h3>
+            <p>Use related documents, comments, approvals, attachments, and history to explain who did what, when, and why.</p>
+          </article>
+          <article>
+            <h3>Spend visibility</h3>
+            <p>Review spend by supplier, commodity, requester, department, project, period, or status when your role has access.</p>
+          </article>
+          <article>
+            <h3>Exception management</h3>
+            <p>Track invoice mismatches, missing receipts, returned expense reports, supplier data issues, and policy exceptions.</p>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Need</th>
+                <th>Where to look</th>
+                <th>Helpful filters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Find my request</td>
+                <td>Activity, My Requests, or search.</td>
+                <td>Requester, status, supplier, date, requisition number.</td>
+              </tr>
+              <tr>
+                <td>Find a PO</td>
+                <td>Orders, Activity, related documents.</td>
+                <td>PO number, supplier, requisition, order status.</td>
+              </tr>
+              <tr>
+                <td>Find approvals waiting on me</td>
+                <td>Home, To Do, approval inbox.</td>
+                <td>Document type, age, amount, requester.</td>
+              </tr>
+              <tr>
+                <td>Find invoices needing action</td>
+                <td>Invoices, To Do, AP exception views.</td>
+                <td>Status, hold reason, supplier, PO, request owner.</td>
+              </tr>
+              <tr>
+                <td>Audit what happened</td>
+                <td>History, comments, approvers, related documents.</td>
+                <td>Timestamp, user, action, comment, attachment.</td>
+              </tr>
+              <tr>
+                <td>Support inventory audits</td>
+                <td>Orders, receiving history, asset or inventory exports if enabled.</td>
+                <td>PO line, item, delivery location, requester, receipt date, remaining quantity.</td>
+              </tr>
+              <tr>
+                <td>Review invoice history</td>
+                <td>Invoices and related PO records.</td>
+                <td>Supplier, invoice number, PO, status, hold reason, payment date, fiscal period.</td>
+              </tr>
+              <tr>
+                <td>Monitor supplier activity</td>
+                <td>Supplier record, onboarding tasks, PO and invoice activity.</td>
+                <td>Supplier status, category, owner, last transaction, pending forms.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Common reports and saved views</h3>
+        <div class="report-grid">
+          <article><strong>Open requisitions</strong><span>Requests still waiting on approval, buyer action, or correction.</span></article>
+          <article><strong>POs pending receipt</strong><span>Orders where goods or services may have arrived but receipts are missing.</span></article>
+          <article><strong>Invoice hold report</strong><span>Invoices blocked by missing receipt, price variance, tax, or supplier data.</span></article>
+          <article><strong>Invoice history</strong><span>Paid, approved, disputed, or on-hold invoices by supplier and period.</span></article>
+          <article><strong>Inventory audit support</strong><span>Received item quantities, delivery sites, requesters, and PO references.</span></article>
+          <article><strong>Supplier onboarding queue</strong><span>New suppliers awaiting requester, procurement, AP, security, or supplier action.</span></article>
+          <article><strong>Approvals aging</strong><span>Work waiting for manager or policy-owner action beyond the expected SLA.</span></article>
+          <article><strong>Expense exceptions</strong><span>Reports returned, missing receipts, policy warnings, or corporate card mismatches.</span></article>
+        </div>
+
+        <details>
+          <summary>Create a useful saved view</summary>
+          <p>If Coupa allows saved views, create views for work you repeat: pending approvals older than 3 days, requisitions pending buyer action, POs pending receipt, invoices on hold, or expenses returned by approver. Name views clearly and avoid private abbreviations that others cannot understand.</p>
+        </details>
+      </section>
+
+      <section id="mobile" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Managers only</p>
+          <h2>Mobile Access and Notifications for Managers</h2>
+          <p>Assume mobile access is enabled only for managers. The mobile experience should help managers clear approvals and respond to time-sensitive work, not replace full desktop review for complex transactions.</p>
+        </div>
+
+        <div class="callout-grid">
+          <article class="callout">
+            <h3>Manager mobile use</h3>
+            <p>Approve low-risk requisitions, invoice approvals, and expense reports when the notification contains enough detail.</p>
+          </article>
+          <article class="callout">
+            <h3>Escalate to desktop</h3>
+            <p>Use the full web app when the item is high value, policy sensitive, attachment-heavy, supplier-risk related, or tied to an invoice exception.</p>
+          </article>
+          <article class="callout">
+            <h3>Notification rule</h3>
+            <p>Manager notifications should focus on approvals waiting for action, returned work, comments that need response, and SLA-sensitive exceptions.</p>
+          </article>
+        </div>
+
+        <h3>Recommended manager notification settings</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Notification</th>
+                <th>Recommended channel</th>
+                <th>Manager action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>New approval assigned</td>
+                <td>Email and mobile push</td>
+                <td>Open the record, review essentials, approve or return with a clear comment.</td>
+              </tr>
+              <tr>
+                <td>Approval aging or SLA reminder</td>
+                <td>Mobile push</td>
+                <td>Act the same day or delegate if you are unavailable.</td>
+              </tr>
+              <tr>
+                <td>Requester comment or clarification</td>
+                <td>Email</td>
+                <td>Respond in Coupa so the decision trail stays with the transaction.</td>
+              </tr>
+              <tr>
+                <td>Invoice or expense exception routed to manager</td>
+                <td>Email, then desktop review</td>
+                <td>Use desktop for line-level review, attachments, receipt validation, or dispute notes.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <details>
+          <summary>Manager mobile approval checklist</summary>
+          <ul class="plain-list">
+            <li><strong>Know the requester:</strong> Confirm the spend belongs to your area of responsibility.</li>
+            <li><strong>Check the amount:</strong> Review total, currency, one-time versus recurring cost, tax, and shipping.</li>
+            <li><strong>Scan risk:</strong> Do not approve from mobile if supplier, legal, security, privacy, or contract context is unclear.</li>
+            <li><strong>Leave useful comments:</strong> If returning work, name the exact correction needed.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="troubleshooting" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Help</p>
+          <h2>Troubleshooting</h2>
+          <p>When asking for help, include the document number, link, supplier, status, screenshot if allowed, what you expected, what happened, and the deadline or business impact.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Problem</th>
+                <th>Likely cause</th>
+                <th>What to do</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cannot log in</td>
+                <td>Wrong URL, SSO issue, inactive user, MFA setup, or role not assigned.</td>
+                <td>Use the official company link, try SSO again, then contact IT or Coupa admin.</td>
+              </tr>
+              <tr>
+                <td>Cannot find a supplier</td>
+                <td>Supplier not onboarded, duplicate naming, inactive record, or restricted access.</td>
+                <td>Search by legal name and domain, then submit a supplier request if no match exists.</td>
+              </tr>
+              <tr>
+                <td>Request stuck in pending approval</td>
+                <td>Approver has not acted, delegated incorrectly, or routing found a missing approver.</td>
+                <td>Check approval chain, add a comment, remind approver, or contact procurement/admin.</td>
+              </tr>
+              <tr>
+                <td>Request stuck in buyer action</td>
+                <td>Procurement review, sourcing, contract, supplier, or category policy issue.</td>
+                <td>Read comments, provide missing details, and contact the named buyer or procurement queue.</td>
+              </tr>
+              <tr>
+                <td>PO not sent to supplier</td>
+                <td>PO transmission failure, wrong supplier contact, blocked supplier, or approval not complete.</td>
+                <td>Verify PO status and supplier contact, then ask procurement/AP to resend or correct.</td>
+              </tr>
+              <tr>
+                <td>Cannot receive</td>
+                <td>You are not the receiver, PO line is closed, receiving is not required, or permissions are missing.</td>
+                <td>Check requested-for user and PO line status, then ask procurement or Coupa admin.</td>
+              </tr>
+              <tr>
+                <td>Invoice on hold</td>
+                <td>Missing receipt, PO mismatch, price variance, tax issue, or supplier data problem.</td>
+                <td>Open the hold reason, correct receipt or PO data, comment for AP, or dispute with supplier.</td>
+              </tr>
+              <tr>
+                <td>Expense returned</td>
+                <td>Missing receipt, wrong category, policy exception, attendee issue, or coding error.</td>
+                <td>Read approver comment, revise the line, add support, and resubmit.</td>
+              </tr>
+              <tr>
+                <td>Search results are poor</td>
+                <td>Wrong filter, date range, status view, supplier name, or document type.</td>
+                <td>Clear filters, search by document number, widen date range, and use related documents.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="glossary" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Reference</p>
+          <h2>Glossary</h2>
+          <p>Use these plain-language definitions when training new users or writing local support articles.</p>
+        </div>
+
+        <div class="glossary">
+          <article><h3>Account coding</h3><p>Financial segments such as cost center, GL account, department, project, region, or entity.</p></article>
+          <article><h3>Approval chain</h3><p>The ordered list of people or groups that must approve a transaction.</p></article>
+          <article><h3>Buyer action</h3><p>A procurement review step before a requisition can continue or become a PO.</p></article>
+          <article><h3>Catalog item</h3><p>An approved item with predefined supplier, description, price, and category data.</p></article>
+          <article><h3>Commodity</h3><p>Spend category used for classification, routing, reporting, and policy control.</p></article>
+          <article><h3>Coupa Supplier Portal</h3><p>A supplier-facing portal where suppliers can manage POs, invoices, and related customer activity when enabled.</p></article>
+          <article><h3>Invoice exception</h3><p>A mismatch or policy issue that prevents straightforward invoice approval or payment.</p></article>
+          <article><h3>Non-catalog request</h3><p>A manually entered purchase request for an item or service not found in the catalog.</p></article>
+          <article><h3>Purchase order</h3><p>The supplier-facing order document generated after approval.</p></article>
+          <article><h3>Punchout</h3><p>A supplier website launched from Coupa that returns a cart to Coupa for approval.</p></article>
+          <article><h3>Receipt</h3><p>Confirmation that goods or services were delivered or accepted.</p></article>
+          <article><h3>Requisition</h3><p>The internal request to buy goods or services.</p></article>
+          <article><h3>Watcher</h3><p>A user who receives visibility or notifications but normally does not approve.</p></article>
+        </div>
+      </section>
+
+      <section id="governance" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Control model</p>
+          <h2>Governance and Good Practice</h2>
+          <p>A good end-user guide should teach the workflow and the control mindset. The goal is not just to click the right button; it is to create clean, auditable spend records.</p>
+        </div>
+
+        <div class="principles">
+          <article>
+            <h3>Buy on policy</h3>
+            <p>Use approved suppliers, preferred contracts, and required forms. Do not split purchases to avoid approval thresholds.</p>
+          </article>
+          <article>
+            <h3>Document the why</h3>
+            <p>Approvers should not need to guess. Put the business reason, project, quote basis, and exception rationale in the record.</p>
+          </article>
+          <article>
+            <h3>Respect data sensitivity</h3>
+            <p>Do not attach confidential, personal, health, payment, or customer data unless policy allows it and the transaction requires it.</p>
+          </article>
+          <article>
+            <h3>Keep the trail in Coupa</h3>
+            <p>Use comments and attachments so future reviewers can understand decisions without hunting through email.</p>
+          </article>
+          <article>
+            <h3>Receive honestly</h3>
+            <p>Only receive what was delivered or accepted. Receipt quality directly affects invoice payment.</p>
+          </article>
+          <article>
+            <h3>Escalate early</h3>
+            <p>If a supplier, PO, invoice, or payment is time-sensitive, add that context before deadlines become emergencies.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 5v14"/></svg>
+  </button>
+
+  <footer class="footer">
+    <p>Designed and created by Shane Shields as an HTML5 guide. Hosted on GitHub.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+qa-*.png
+server.*.log
+github-ready/
+coupa-end-user-guide-github-ready.zip
+Thumbs.db
+.DS_Store
